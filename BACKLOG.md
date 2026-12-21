@@ -43,7 +43,7 @@ Numbers stay the same from release to release. 1, 3, 4, 5 and 8 shipped in 0.4.0
 ## Decisions from BC
 
 - 2026-11-16, 6:55 PM: "Calm rules don't apply" to N6. It plays as the original does.
-- 2026-11-22, 4:05 PM: "lets make a new game from our github backlog. lets make a game like brotato." N6 picked.
+- 2026-11-22, 4:05 PM: "lets make a new game from our github backlog. lets make a game like [an arena survivor game]." N6 picked.
 - 2026-11-22, picks the same afternoon: garden gnome against garden pests. Clean toy render as 2D sprites. The run ends when health runs out, with unlocks and records kept and three difficulty levels. 10 waves in the MVP, a 20 wave mode later.
 - 2026-11-22, 4:17 PM: "No boss battles". "lets focus on just 1 level right now and get the gameplay and graphics in place before adding multiple levels". "you can move forward using yuor best judgement". Brief approved. The name stays Pocket Horde as the working name (Claude's call).
 - 2026-11-22, 5:04 PM: "we need hd background and character graphics". HD painted garden, gnome and pests made with Nano Banana Pro and shipped in 0.1.0.
